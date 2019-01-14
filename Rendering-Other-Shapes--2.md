@@ -27,11 +27,11 @@ node test.js
 
 3) Name the class as the same as the corresponding shape in Powerpoint. Set up the constructor, and call the base class. It's ok, if you don't know what each propery has.
 
-```
+```typescript
 export default class Triangle extends ElementRenderer {
 	constructor(scaler: GridScaler, element: PowerpointElement, pptDetails: PowerpointDetails, rendererOptions: RendererOptions) {
-		super(scaler, element, pptDetails, rendererOptions);
-	}
+ super(scaler, element, pptDetails, rendererOptions);
+}
 
 ```
 
